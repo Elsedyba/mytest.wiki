@@ -1,3 +1,4 @@
 Welcome to the mytest wiki!
 
 ![](https://github.com/Elsedyba/mytest/blob/master/th.jfif)
+![](https://github.com/Elsedyba/mytest/blob/master/image.png)
